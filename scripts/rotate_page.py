@@ -65,11 +65,11 @@ def pick_pdf_ref(pdf_dir: str, old: date, given: str | None) -> str:
         sha = git("log", "-1", "--format=%H", "origin/main", "--", f":(glob){pdf_dir}/*.pdf")
         if not sha:
             sys.exit(f"No PDFs ever committed in {pdf_dir}/; give --pdf-ref")
-        since = git("log", "--format=    %h %ad %s", "--date=short",
+        since = git("log", "--format=%h %ad %s", "--date=short",
                     f"--since={old} 23:59:59 +0530", "origin/main", "--", f":(glob){pdf_dir}/*.pdf")
         if since:
             print(f"  PDF builds in {pdf_dir}/ after {old} (is the newest still for {old}?):")
-            print(since)
+            print("\n".join("    " + line for line in since.split("\n")))
     # The link must work on github.com, so the commit must be on origin/main.
     if subprocess.run(["git", "-C", str(REPO_ROOT), "merge-base", "--is-ancestor",
                        sha, "origin/main"]).returncode:

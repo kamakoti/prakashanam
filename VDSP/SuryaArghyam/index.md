@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Surya Arghyam
-date: 2025-12-22
+date: 2026-12-22
 parent: VDSP
 folder: SuryaArghyam
 simple_title: "Surya Arghyam"
