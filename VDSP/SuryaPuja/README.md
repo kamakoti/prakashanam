@@ -13,7 +13,17 @@
 
 இத்தகைய உயர்ந்த புண்ய தினங்களில் ஸூர்ய பகவானைப் பூஜித்து, தர்ம கார்யங்களில் ஈடுபட்டு, குருவருளுக்கும் திருவருளுக்கும் பாத்திரமாகி உய்வோமாக. இதற்கான லகுவான பூஜா பத்ததி பல லிபிகளில் வெளியிடப்படுகிறது.
 
-**குறிப்பு: வரவிருக்கும் தக்ஷிணாயன புண்ய காலம் மும்மடங்கு சிறப்பானது ஏனெனில் அன்று பானு ஸப்தமியும் பாதா₁ர்க்கமும் ஆகும். இந்த மிக அபூர்வமான புண்ய காலத்தை நாம் கண்டிப்பாக நல்லபடியாக பயன்படுத்திக்கொள்ள வேண்டும்.**
+**5128 பராபவ ௵ ஸூர்ய பூஜை தினங்கள்:**
+
+- 2026-ஜூன்-21 (ஆனி ௴ 7 ௳): (ஸாயந) தக்ஷிணாயனம், பானு ஸப்தமி, பாதா₁ர்க்கம்
+- 2026-ஸெப்-6 (ஆவணி ௴ 21 ௳): பாதா₁ர்க்கம்
+- 2026-அக்-18 (ஐப்பசி ௴ 1 ௳): பானு ஸப்தமி
+- 2026-நவ-1 (ஐப்பசி ௴ 15 ௳): பானு ஸப்தமி
+- 2026-நவ-22 (கார்த்திகை ௴ 6 ௳): பாதா₁ர்க்கம்
+- 2026-டிச-22 (மார்கழி ௴ 7 ௳): [(ஸாயந) உத்தராயணம்](../SuryaPuja-Uttarayanam/)
+- 2027-ஜன-15 (தை ௴ 1 ௳): [மகர ஸங்க்ராந்தி](../MakaraSankranti/)
+- 2027-பிப்-13 (மாசி ௴ 1 ௳): [ரத ஸப்தமி](../SuryaPuja-RathaSaptami/)
+- 2027-மார்ச்-28 (பங்குனி ௴ 14 ௳): பாதா₁ர்க்கம்
 
 🙏 ஜய ஜய ஶங்கர! ஹர ஹர ஶங்கர! 🙏
 {: .pranam}
@@ -33,7 +43,17 @@ Our Jagadguru Shri Kanchi Kamakoti Moolamnaya Sarvajna Peetadhipati Shankarachar
 
 Let us worship Surya Bhagavan on such highly sacred days, involve ourselves in dharma karyas, become worthy recipients of the grace of Guru/Ishvara and progress. A laghu puja paddhati is being released in many lipis for this purpose.
 
-**Note: The upcoming Dakshinayana Punya Kala is triply special in that it is also a Bhanu Saptami and Patarka. We should certainly make good use of this very rare punya kala!**
+**Surya Puja dates of 5128 Paraabhava:**
+
+- 2026-Jun-21 (Mithuna 7): (Sayana) Dakshinayanam, Bhanu Saptami, Patarka
+- 2026-Sep-6 (Simha 21): Patarka
+- 2026-Oct-18 (Tula 1): Bhanu Saptami
+- 2026-Nov-1 (Tula 15): Bhanu Saptami
+- 2026-Nov-22 (Vrishchika 6): Patarka
+- 2026-Dec-22 (Dhanus 7): [(Sayana) Uttarayanam](../SuryaPuja-Uttarayanam/)
+- 2027-Jan-15 (Makara 1): [Makara Sankranti](../MakaraSankranti/)
+- 2027-Feb-13 (Kumbha 1): [Ratha Saptami](../SuryaPuja-RathaSaptami/)
+- 2027-Mar-28 (Meena 14): Patarka
 
 🙏 Jaya Jaya Shankara! Hara Hara Shankara! 🙏 
 {: .pranam}

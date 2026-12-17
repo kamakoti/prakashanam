@@ -8,7 +8,13 @@
       | append: include.folder %}
   {% else %}
     {% assign slug = page.slug | default: include.folder %}
-    {% assign url = site.baseurl
+    {% comment %} Archived pages (pdf_ref) show the PDFs as they were at that commit. {% endcomment %}
+    {% if page.pdf_ref %}
+      {% assign base = "https://github.com/kamakoti/prakashanam/blob/" | append: page.pdf_ref %}
+    {% else %}
+      {% assign base = site.baseurl %}
+    {% endif %}
+    {% assign url = base
       | append: "/"
       | append: include.parent
       | append: "/"

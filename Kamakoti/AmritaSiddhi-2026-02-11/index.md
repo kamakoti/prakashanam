@@ -3,6 +3,7 @@ layout: post
 date: 2026-02-11
 parent: Kamakoti
 folder: AmritaSiddhi
+pdf_ref: 73647d715d9230bc06c9d2055e4e304c6b8f1fc2
 simple_title: "Budhanuradha Amrita Siddhi Yoga Devi Parayanam"
 banner: kamakoti
 title:

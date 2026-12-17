@@ -3,8 +3,8 @@ layout: post
 title: Yama Tarpanam (Krishna Angaraka Chaturdashi)
 date: 2026-03-17
 parent: VDSP
-folder: YamaTarpanam-2026-03-17
-slug: YamaTarpanam
+folder: YamaTarpanam
+pdf_ref: 84f4189a4ec674eff8afbfb16cd420ab80891af9
 simple_title: "Yama Tarpanam (Krishna Angaraka Chaturdashi)"
 banner: vdsp
 title:

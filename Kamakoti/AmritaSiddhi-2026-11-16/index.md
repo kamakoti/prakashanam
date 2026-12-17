@@ -4,6 +4,7 @@ date: 2026-11-16
 parent: Kamakoti
 draft: true
 folder: AmritaSiddhi
+pdf_ref: 79ea11832c91a76cc286b205a289a1fe6242662f
 simple_title: Somashravana Amrita Siddhi Yoga Devi Parayanam
 banner: kamakoti
 title:

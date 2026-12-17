@@ -22,7 +22,9 @@ Config file is NEVER modified — source of truth is user-maintained.
 
 from __future__ import annotations
 
+import re
 import shutil
+import subprocess
 import sys
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -82,6 +84,21 @@ def english_date(d: date) -> str:
 
 def tamil_date(d: date) -> str:
     return f"{d.year}-{TAMIL_MONTHS[d.month]}-{d.day}"
+
+
+def pdf_ref(repo: Path, pdf_dir: str) -> str:
+    """Commit whose PDFs an archived page shows (see _includes/script-grid.html)."""
+    def git(*a):
+        r = subprocess.run(["git", "-C", str(repo), *a], capture_output=True, text=True)
+        return r.stdout.strip() if r.returncode == 0 else ""
+    return git("log", "-1", "--format=%H", "--", f":(glob){pdf_dir}/*.pdf") or git("rev-parse", "HEAD")
+
+
+def add_pdf_ref(index_md: Path, sha: str) -> None:
+    text = index_md.read_text(encoding="utf-8")
+    text = re.sub(r"^pdf_ref:.*\n", "", text, flags=re.M)
+    text = re.sub(r"^(folder:.*)$", rf"\1\npdf_ref: {sha}", text, count=1, flags=re.M)
+    index_md.write_text(text, encoding="utf-8")
 
 
 # ---- index.md generator ----------------------------------------------------
@@ -215,6 +232,11 @@ def main() -> int:
                 print(f"  {name}: WARNING - {filename} missing from "
                       f"{folder_path.name}/; archive will lack it too",
                       file=sys.stderr)
+
+        # Archived page links to the PDFs as they are now (pdf_ref).
+        if (archive_path / "index.md").exists():
+            add_pdf_ref(archive_path / "index.md",
+                        pdf_ref(REPO_ROOT, f"{parent_dir.relative_to(REPO_ROOT)}/{leaf}"))
 
         # Overwrite the current index.md with the new event's front matter.
         # README.md, cover.jpg, PDFs and everything else in AmritaSiddhi/

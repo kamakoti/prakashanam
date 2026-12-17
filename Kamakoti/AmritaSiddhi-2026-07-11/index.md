@@ -3,6 +3,7 @@ layout: post
 date: 2026-07-11
 parent: Kamakoti
 folder: AmritaSiddhi
+pdf_ref: 79ea11832c91a76cc286b205a289a1fe6242662f
 simple_title: Shanirohini Amrita Siddhi Yoga Devi Parayanam
 banner: kamakoti
 title:
